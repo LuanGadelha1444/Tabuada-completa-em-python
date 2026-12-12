@@ -19,4 +19,4 @@ Este projeto foi desenvolvido para praticar conceitos básicos de programação 
 
 ---
 
-**Desenvolvido por Luan.**
+**Desenvolvido por Luan Gadelha.**
